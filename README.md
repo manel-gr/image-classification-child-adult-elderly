@@ -34,7 +34,6 @@ https://universe.roboflow.com/kpz2/child-adult-elderly
 
 ## Authors
 - Manel Garmachi
-- Ranim Cherif
-
+- manel.garmmachi@esen.tn
 ## Academic Year
 2026-2027
